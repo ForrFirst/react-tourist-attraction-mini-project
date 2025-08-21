@@ -1,14 +1,18 @@
 //import { useState } from 'react'
 import './App.css'
-//import Home from './pages/Home'
+import PlaceList from './components/PlaceList'
 
 function App() {
 
   return (
     <>
-      <p>11</p>
+     <PlaceList />
     </>
   )
 }
 
 export default App
+
+
+
+
