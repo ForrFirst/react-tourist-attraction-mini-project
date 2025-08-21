@@ -1,7 +1,14 @@
-import "./App.css";
+//import { useState } from 'react'
+import './App.css'
+//import Home from './pages/Home'
 
 function App() {
-  return <div className="App">{/* Start coding here */}</div>;
+
+  return (
+    <>
+      <p>11</p>
+    </>
+  )
 }
 
-export default App;
+export default App
