@@ -31,8 +31,9 @@ export default function PlaceList() {
   }, [search]);
 
   return (
-    <div className="max-w-4xl mx-auto px-4 py-8">
-      <h1 className="text-3xl font-bold text-center text-sky-600 mb-6">เที่ยวไหนดี</h1>
+    <div className="max-w-5xl mx-auto px-4 py-8">
+      <h1 className="text-3xl font-bold text-center text-sky-500 mb-6">เที่ยวไหนดี</h1>
+      <p className="px-9">ค้นหาที่เที่ยว</p>
 
       <div className="mb-8">
         <SearchInput value={search} onChange={setSearch} />
